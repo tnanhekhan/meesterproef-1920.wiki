@@ -28,11 +28,11 @@ De Voice Interface is het gedeelte dat gebruikt wordt door de leerlingen. Hier k
 Op basis van het woord moet er door middel van Machine Learning en Artificial Intelligence een afbeelding gegenereerd worden dat te herkennen is door de doelgroep. De Image Generator moet zodanig problemen met copyright voorkomen. De implementatie van een Image Generator wordt waarschijnlijk niet gerealiseerd wegens de moeilijkheidsgraad van dit onderdeel. Hier moet nog wat meer onderzoek naar gedaan worden.
 
 ### Product Stack
-Voor de CMS wordt een [Node Express app](https://expressjs.com/) met daarbij een [Firebase Back-end](https://firebase.google.com/) om alle data op te slaan. MongoDB o 
+Voor de CMS wordt een [Node Express app](https://expressjs.com/) met daarbij een [Firebase Back-end](https://firebase.google.com/) om alle data op te slaan. MongoDB of een SQL-oplossing is een alternatief om data op te slaan.
 
 Voor de Voice Interface wordt er gebruik gemaakt van [Google Conversation Actions](https://developers.google.com/assistant/conversational).
 
-Hoe de Image Generator geimplementeerd wordt is nog onduidelijk. Er kan gekeken worden naar een implementatie met behulp van [Google Vision AI](https://cloud.google.com/vision?hl=nl) 
+Hoe de Image Generator geïmplementeerd wordt is nog onduidelijk. Er kan gekeken worden naar een implementatie met behulp van [Google Vision AI](https://cloud.google.com/vision?hl=nl) 
 
 ### Proces
 Dit project heeft een scrum-achtige opzet. Er zijn vijf sprints die ieder een week duren. Elke maandag is er een soort sprint planning en elke vrijdag is er een soort sprint review waarbij de vooruitgang van de week wordt gepresenteerd. Aan het eind van elke week wordt er dus een Minimum Viable Product (MVP) verwacht. Yuri Westplat is hier de product owner van dit project.
