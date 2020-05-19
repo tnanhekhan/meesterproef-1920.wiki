@@ -35,11 +35,9 @@ Voor de Voice Interface wordt er gebruik gemaakt van [Google Conversation Action
 Hoe de Image Generator geïmplementeerd wordt is nog onduidelijk. Er kan gekeken worden naar een implementatie met behulp van [Google Vision AI](https://cloud.google.com/vision?hl=nl) 
 
 ### Proces
-Dit project heeft een scrum-achtige opzet. Er zijn vijf sprints die ieder een week duren. Elke maandag is er een soort sprint planning en elke vrijdag is er een soort sprint review waarbij de vooruitgang van de week wordt gepresenteerd. Aan het eind van elke week wordt er dus een Minimum Viable Product (MVP) verwacht. Yuri Westplat is hier de product owner van dit project.
+Dit project heeft een scrum-achtige opzet. Er zijn vijf sprints die ieder een week duren. Elke maandag is er een soort sprint planning en elke vrijdag is er een soort sprint review waarbij de vooruitgang van de week wordt gepresenteerd. Aan het eind van elke week wordt er dus een Minimum Viable Product (MVP) verwacht. Yuri Westplat is hier de product owner van dit project, Heralt Levant en Tabish Nanhekhan zijn de developers van dit project en Vasilis van Gemert is de coach. Er is zijn ook studenten van HvA CMD die als Design Team fungeren.
 
-#### Team
-VOCAB wordt gemaakt in samenwerking met OBA en studenten van de HvA. Hier zijn alle deelnemers van dit project:
-
+Hier zijn alle deelnemers van dit project:
 - Yuri Westplat (Product Owner)
 - Vasilis van Gemert (Coach)
 - Studenten HvA CMD (Design Team)
