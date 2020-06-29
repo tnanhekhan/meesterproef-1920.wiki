@@ -3,4 +3,5 @@
 In deze wiki is mijn individuele progressie gedocumenteerd.
 
 ## Inhoudsopgave
-- [Week 1](https://github.com/tnanhekhan/meesterproef-1920/wiki/Week-1)
+- [Debriefing](https://github.com/tnanhekhan/meesterproef-1920/wiki/Debriefing)
+- [Product Biografie](https://github.com/tnanhekhan/meesterproef-1920/wiki/Product-Biografie)
