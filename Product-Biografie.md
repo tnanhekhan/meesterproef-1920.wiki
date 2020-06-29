@@ -1,0 +1,1 @@
+Dit is mijn product biografie voor [Vocab](https://github.com/tnanhekhan/vocab) in samenwerking met [Heralt Levant](https://github.com/heralt).
