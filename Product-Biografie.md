@@ -128,6 +128,6 @@ Authenticatie heb ik geïmplementeerd met behulp van [Firebase Authentication](h
 Deze `signInWithEmailAndPassword` is niet beschikbaar in de Node.js Firebase SDK. Er word wel een `idToken` naar de server gestuurd voor een mogelijke session implementatie.
 
 ## Week 5
-Dit is de laatste week van het project. Donderdag is de laatste demo voor de opdrachtgever en Vrijdag is de Expo waar we ons product voor iedereen presenteren. Deze week gin voornamelijk over de puntjes op de i zetten. Ik heb in de CMS een account administratie gedeelte gemaakt zodat de opdrachtgever kan beheren wie toegang heeft tot de app. Verder was het deze week vooral bugfixes en toevoegen van kleine interacties.
+Dit is de laatste week van het project. Donderdag is de laatste demo voor de opdrachtgever en vrijdag is de Expo waar we ons product voor iedereen presenteren. Deze week gin voornamelijk over de puntjes op de i zetten. Ik heb in de CMS een account administratie gedeelte gemaakt zodat de opdrachtgever kan beheren wie toegang heeft tot de app. Verder was het deze week vooral bugfixes en toevoegen van kleine interacties.
 
 Qua kleine veranderingen heb ik onder andere: een favicon toegevoegd, [confirm](https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm)-dialogs toegevoegd en een paar css wijzigingen zoals ronde hoeken bij buttons.
