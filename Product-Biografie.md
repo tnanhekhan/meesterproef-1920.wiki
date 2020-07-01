@@ -114,5 +114,20 @@ module.exports.getWordLists = () => {
 
 Een repository is de enige die toegang heeft tot Firebase services zoals Cloud Storage of de database zodat onbevoegde klassen geen toegang hebben tot de database en zomaar dingen kunnen wijzigen.
 
+Authenticatie heb ik geïmplementeerd met behulp van [Firebase Authentication](https://firebase.google.com/docs/auth). Dit is gedaan zodat alleen bevoegden, data kunnen aanpassen. Het probleem met de Firebase authenticatie is dat het inloggen alleen werkt met Javascript. Het houdt zich dus niet ecjt aan Progressive Enhancement, want login is toch deel van core functionaliteit. Dit is jammer omdat de rest van de applicatie wel gewoon werkt zonder Javascript. Hier is een stukje van het javascript in de client:
+```javascript
+            firebase.auth()
+                .signInWithEmailAndPassword(usernameInput.value, passwordInput.value)
+                .then(success => {
+                    firebase.auth().currentUser.getIdToken(true)
+                        .then(idToken => {
+                            post(window.location.href, {idToken: idToken});
+                        });
+                })
+```
+Deze `signInWithEmailAndPassword` is niet beschikbaar in de Node.js Firebase SDK. Er word wel een `idToken` naar de server gestuurd voor een mogelijke session implementatie.
+
 ## Week 5
 Dit is de laatste week van het project. Donderdag is de laatste demo voor de opdrachtgever en Vrijdag is de Expo waar we ons product voor iedereen presenteren. Deze week gin voornamelijk over de puntjes op de i zetten. Ik heb in de CMS een account administratie gedeelte gemaakt zodat de opdrachtgever kan beheren wie toegang heeft tot de app. Verder was het deze week vooral bugfixes en toevoegen van kleine interacties.
+
+Qua kleine veranderingen heb ik onder andere: een favicon toegevoegd, [confirm](https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm)-dialogs toegevoegd en een paar css wijzigingen zoals ronde hoeken bij buttons.
